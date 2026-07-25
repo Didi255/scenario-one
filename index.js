@@ -10,4 +10,8 @@ app.get('/health', (req, res) => {
   res.json({ status: 'ok', timestamp: new Date().toISOString() });
 });
 
+app.get('/team', (req, res) => {
+  res.send('<h1>Team Route</h1><p>Deployed via CI/CD pipeline 🚀</p>');
+});
+
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
